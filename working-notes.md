@@ -2407,17 +2407,6 @@ _Made up by the AI in auto mode, 2026-11-12 · about a creature of the wilds of 
 - The limit lies amongst elder eyes witnessing this magic at night-keeping village elders awoken by dreamy awakening feeling sudden urge towards ancient songs lost generations ago
 - Shimmering wings reveal hidden pathways leading nowhere through mystical maze-like forest connecting unknown worlds beyond imagination bringing forth new species emerging out like mist formed using enchanted river water or molten ironworking fireside sparks creating tiny lifeforms never seen before capturing essence spirit beauty interlinked eternal timelessness yet fleeting moments leaving behind only memories shared between distant travelers passing whisperer winds along Serpentine Trail stretching Moonfall rise toward Crimson Ridge forever changed hearts whispered secrets embedded deep into soul woven threads intertwining fates transcending realms across epochs carried tales etched upon heartstrings resonating long after initial encounter fading in collective memory shaping destinies subtly stirring lives transforming them anew amidst the ever-shifting tapestry spun. Shimmering ethereal beings dancing twilight glow emanating delicate song harmonizing unison with rustling leaves conjure enchanting symphony filling every corner echo reverberate throughout ages inspiring profound fascination and wonderment drawing villagers closer together sharing stories passed down hushed tones each one unique melody blending3147: Whisperwind's Silverstream Meadow, Ashen Reach
 
-### Elara Finchling - Dream Weaver (Pitch)
-
-<!-- review-key: rest:idea-mweu83kx -->
-<!-- added by the AI -->
-_Made up by the AI in auto mode, 2026-11-13 · about a person who lives somewhere in Verrowen: the Woodland Road, the Monster Wood's western edge, Ashen Reach, or a village not yet named._
-
-- Race/Type of Person Unknown
-- Trades As an Artificer's Apprentice learning basic crafts under Master Smith Doric.
-- Wants:* Knowledge about artifacts connecting worlds through rifts discovered by her father studying ancient texts at Stoneheart Inn
-- Fear*: Losing herself between realities after sleeping beneath constellations during brief windows traversing time-space fabric interlinking different epochs leaving traces upon awakening influenced subtly infused aspirations imprinted within subconscious minds stirred while asleep when witnessing fleeting glimpses reflecting distant realms seen solely certain moon phases occurring once per decade revealing ephemeral window permitting encounters crossing eras leaving witnesses awestruck carrying tales murmuring altered life reshaped bearing secrets whispered generations long since initial meeting faded out collective memory like myth passed down hushed tones among villagers recalling stories weaving unbroken lineage shrouded enigma persists inspiring curiosity fascination reverence for ages past.
-
 ### Whisperwind Ashen Hollow Canyons (Pitch)
 
 <!-- review-key: rest:idea-mwev0do0 -->
