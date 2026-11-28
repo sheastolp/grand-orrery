@@ -2407,17 +2407,6 @@ _Made up by the AI in auto mode, 2026-11-12 · about a creature of the wilds of 
 - The limit lies amongst elder eyes witnessing this magic at night-keeping village elders awoken by dreamy awakening feeling sudden urge towards ancient songs lost generations ago
 - Shimmering wings reveal hidden pathways leading nowhere through mystical maze-like forest connecting unknown worlds beyond imagination bringing forth new species emerging out like mist formed using enchanted river water or molten ironworking fireside sparks creating tiny lifeforms never seen before capturing essence spirit beauty interlinked eternal timelessness yet fleeting moments leaving behind only memories shared between distant travelers passing whisperer winds along Serpentine Trail stretching Moonfall rise toward Crimson Ridge forever changed hearts whispered secrets embedded deep into soul woven threads intertwining fates transcending realms across epochs carried tales etched upon heartstrings resonating long after initial encounter fading in collective memory shaping destinies subtly stirring lives transforming them anew amidst the ever-shifting tapestry spun. Shimmering ethereal beings dancing twilight glow emanating delicate song harmonizing unison with rustling leaves conjure enchanting symphony filling every corner echo reverberate throughout ages inspiring profound fascination and wonderment drawing villagers closer together sharing stories passed down hushed tones each one unique melody blending3147: Whisperwind's Silverstream Meadow, Ashen Reach
 
-### Whisperwind’s Ashen Spritelings (Pitch)
-
-<!-- review-key: rest:idea-mwefa84s -->
-<!-- added by the AI -->
-_Made up by the AI in auto mode, 2026-11-13 · about a custom, saying, food or rule of daily life somewhere in Verrowen: the Woodland Road, the Monster Wood's western edge._
-
-- **What It Is:** Tiny magical creatures known locally at Verrowen.
-- **Who:** The inhabitants of several villages along Serpentine Trail are rumored by children.
-- **Where:** Near Stoneheart Inn on both sides during summer nights when it's quiet outside (near Moonfall).
-- **How It Works:** These spritely beings appear like will-o'-the-wisps around dusk after sundown till dawn every decade under certain moon phases appearing different shades depending upon villagers' descriptions - from light grayish green or silver through varying degrees brown then dark grey-black speckled ash-gray colors each time they show up bringing brief inspiration before leaving silently until next generation awakens feeling slightly changed subtly carrying desires planted deep within hearts while sleeping beneath constellations casting fleeting glimpses reflecting distant realms seen solely under these rare circumstances.
-
 ### The Whisperwind Elven Harp Traders Guild (Pitch)
 
 <!-- review-key: rest:idea-mweig1qn -->
