@@ -30,6 +30,7 @@ All halflings. The five Elders vote; Osric speaks for them and doesn't.
 | **The Wellhouse family** | Elves | Owners of the Wellhouse tavern | Wealthy, came centuries ago out of a soft spot for sharing. Ostracized. Keep to the tavern. | |
 | **Burn** | Human, M, about 45 | The Wellhouse's regular | Short, mustached, red cap. Drops one-line roasts from his bar stool, only when it's funny, about what people do and never who they are. The Wellhouses' one friend. Swears red-capped mushrooms make you grow. A little fire magic. | A runaway court jester from the capital, hiding from the noble his joke offended. |
 | **The Town Crier** | Halfling, M, 58 | Town crier | Booming, cheerful and impossible to ignore — remarkable in a halfling. Rings the bell at the market cross, calls every notice exactly as it's written, and makes a small ceremony of it. Fond of a tankard once the last call is done. | |
+| **Rosin** | Vine orb, it, about 10 | The Wellhouse's hearth-orb | A floating orb of living vines with one fiery eye, crystal antennae and a wisp of red smoke. Bobs over the Wellhouse bar. Laid-back, a little stoned on the pipe smoke, dry and cheeky, with terrible puns about plants, smoke and taverns. Swears it can see another tavern in its smoke, where it co-hosts for a man called Sheamus. | Its eye burns on mana nobody gave it, which artificers say can't happen, and what it sees in its smoke is real. |
 
 ### The Kingdom
 

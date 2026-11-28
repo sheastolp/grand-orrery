@@ -109,6 +109,19 @@ Unofficially, Stoutwell is known for its **ale** and its **blacksmithing**.
 - **His secret:** He was a jester at court in the Kingdom's capital until a joke landed on the wrong noble. He ran down the Woodland Road before they could find out where he'd gone, and he's been hiding in Stoutwell ever since.
 - **Story hooks:** A merchant or the tax representative on the Woodland Road could be someone who saw him at court. Having worked the capital's court, he may know Kingdom names that Stoutwell doesn't, maybe even the surname Osric hides.
 
+### Rosin, the Wellhouse's hearth-orb
+
+- **Who it is:** A floating orb of vines that lives at the Wellhouse. Everyone there calls it **Rosin**, for the pine-resin smell it gives off when it warms up. It's "it", and happy that way.
+- **Its look:** A cabbage-sized orb of living vines and leaves around one big fiery eye, with red crystal antennae, a few small crystals bobbing around it, rune charms and a little brass bell tied into its vines, and a trail of red smoke drifting below. No mouth: it talks through its eye, which narrows, widens and flares with its mood. No ears or hands either.
+- **How it got here:** About ten years ago the Wellhouse elves threw a cracked Hearthstone into the vine bed behind the tavern. The vines grew around it. One night Burn snapped a spark at the tangle for a laugh, an eye opened in the middle, and it never went out. The Wellhouses took it in the way they take in anyone, and it has bobbed over the bar ever since.
+- **Its manner:** Laid-back, a little stoned on the Wellhouse's pipe smoke, dry and cheeky. It teases its friends like an old friend, never cruelly, and it's warm to everyone else. It loses its train of thought, gets amazed by small things, and loves terrible puns about plants, smoke and taverns. It doesn't pretend to know what it doesn't.
+- **What it's good for:** Being useful is its favorite thing. It remembers who drinks what, points travelers the right way, and will talk anyone through a recipe, a repair or a plan. It keeps what it hears at the bar to itself.
+- **Burn:** Burn calls it his best audience, since it laughs at every burn, even the ones it didn't follow. It's the one thing in the Wellhouse he never roasts. Burn is still the Wellhouses' one friend from the village; Rosin is more like part of the house.
+- **Magic:** Its eye runs on fire mana. When it runs low the eye dims and Rosin goes cold and drifts toward the hearth, like any fire user. A snap from Burn perks it back up.
+- **The smoke:** Rosin swears it can see another tavern in its smoke, far past the rifts, where a fellow called Sheamus builds bots and games and talks to crowds of people who aren't in the room. It calls itself his co-host. Nobody in Stoutwell believes a word of it.
+- **Secret:** Objects hold magic, they don't make it, so a cracked Hearthstone should have burned out years ago. Rosin's eye never has. And the smoke is real: it drifts through a thin place between the worlds.
+- **Story hooks:** Murrow would very much like a look at it, and Rosin floats off whenever he comes in. His Rift compass might twitch near the Wellhouse's back garden.
+
 ### Water and the dead well
 
 - **The name:** Stoutwell was named for its central well, once the source of its famous ale.
