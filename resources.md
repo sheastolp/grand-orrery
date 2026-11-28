@@ -189,13 +189,6 @@ _Made up by the AI in auto mode, 2026-11-11 · about a small everyday magic item
 
 ### Small crystal jewelry
 
-#### 🗝️ Whispersong Crystal Band ⏰ (Pitch)
-
-<!-- review-key: rest:idea-mwdzaeu0 -->
-<!-- added by the AI -->
-_Made up by the AI in auto mode, 2026-11-12 · about a small everyday magic item or tool found or made somewhere in Verrowen, who makes it, what it costs and its limits._
-- **Does:** Concentrates latent wind magic enhancing dexterity.
-
 ### Enchanted item
 
 #### 📦 Whisperwind’s Dream Thread 🗜️ (Pitch)
