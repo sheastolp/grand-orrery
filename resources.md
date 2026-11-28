@@ -195,14 +195,6 @@ _Made up by the AI in auto mode, 2026-11-11 · about a small everyday magic item
 
 ### Tools - Feathers hook Iron hooks
 
-#### 📦 Whisperwind Ember Featherhook 🌬️ (Pitch)
-
-<!-- review-key: rest:idea-mwepiddo -->
-<!-- added by the AI -->
-_Made up by the AI in auto mode, 2026-11-13 · about a small everyday magic item or tool found or made somewhere in Verrowen, who makes it, what it costs and its limits._
-- It allows one carrying weighty loads on heavy tasks such as logging or dragging stones while being halved.
-- Made By:
-
 ### Herbal concoction
 
 #### 🌑 Ashen Whisper Elixir of Dreamweaver Vine (Pitch)
