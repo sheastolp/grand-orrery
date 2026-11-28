@@ -2407,15 +2407,6 @@ _Made up by the AI in auto mode, 2026-11-12 · about a creature of the wilds of 
 - The limit lies amongst elder eyes witnessing this magic at night-keeping village elders awoken by dreamy awakening feeling sudden urge towards ancient songs lost generations ago
 - Shimmering wings reveal hidden pathways leading nowhere through mystical maze-like forest connecting unknown worlds beyond imagination bringing forth new species emerging out like mist formed using enchanted river water or molten ironworking fireside sparks creating tiny lifeforms never seen before capturing essence spirit beauty interlinked eternal timelessness yet fleeting moments leaving behind only memories shared between distant travelers passing whisperer winds along Serpentine Trail stretching Moonfall rise toward Crimson Ridge forever changed hearts whispered secrets embedded deep into soul woven threads intertwining fates transcending realms across epochs carried tales etched upon heartstrings resonating long after initial encounter fading in collective memory shaping destinies subtly stirring lives transforming them anew amidst the ever-shifting tapestry spun. Shimmering ethereal beings dancing twilight glow emanating delicate song harmonizing unison with rustling leaves conjure enchanting symphony filling every corner echo reverberate throughout ages inspiring profound fascination and wonderment drawing villagers closer together sharing stories passed down hushed tones each one unique melody blending3147: Whisperwind's Silverstream Meadow, Ashen Reach
 
-### Whisperwind Elven Harp Traders (Pitch)
-
-<!-- review-key: rest:idea-mwe9tre5 -->
-<!-- added by the AI -->
-_Made up by the AI in auto mode, 2026-11-13 · about a people, trade, guild or group found across Verrowen, and where they live or travel._
-
-- They are believed unique among elves because they trade musical instruments crafted using enchantments derived exclusively while asleep.
-- Their origins trace back centuries ago from faraway forests filled amidst moonlit nights beneath the stars connecting realms revealing ancient secrets still passed down generation-to-generation unbroken thread weaving tales told of mystical harpists bringing peace while never truly seen ever again yet forever imprinted memories shared among generations adding another layer deepening fascination surrounding this enigmatic group spanning numerous lands creating unity despite distance itself ultimately becoming synonymous identity deeply cherished essence defining Verrowen's rich culture.
-
 ### The Whispersong Crystal Conduit - Elara Finchling (Pitch)
 
 <!-- review-key: rest:idea-mwec67pg -->
