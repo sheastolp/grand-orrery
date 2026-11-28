@@ -2407,17 +2407,6 @@ _Made up by the AI in auto mode, 2026-11-12 · about a creature of the wilds of 
 - The limit lies amongst elder eyes witnessing this magic at night-keeping village elders awoken by dreamy awakening feeling sudden urge towards ancient songs lost generations ago
 - Shimmering wings reveal hidden pathways leading nowhere through mystical maze-like forest connecting unknown worlds beyond imagination bringing forth new species emerging out like mist formed using enchanted river water or molten ironworking fireside sparks creating tiny lifeforms never seen before capturing essence spirit beauty interlinked eternal timelessness yet fleeting moments leaving behind only memories shared between distant travelers passing whisperer winds along Serpentine Trail stretching Moonfall rise toward Crimson Ridge forever changed hearts whispered secrets embedded deep into soul woven threads intertwining fates transcending realms across epochs carried tales etched upon heartstrings resonating long after initial encounter fading in collective memory shaping destinies subtly stirring lives transforming them anew amidst the ever-shifting tapestry spun. Shimmering ethereal beings dancing twilight glow emanating delicate song harmonizing unison with rustling leaves conjure enchanting symphony filling every corner echo reverberate throughout ages inspiring profound fascination and wonderment drawing villagers closer together sharing stories passed down hushed tones each one unique melody blending3147: Whisperwind's Silverstream Meadow, Ashen Reach
 
-### Whisperwind Ashen Hollow Elves (Pitch)
-
-<!-- review-key: rest:idea-mwezq6hf -->
-<!-- added by the AI -->
-_Made up by the AI in auto mode, 2026-11-13 · about a people, trade, guild or group found across Verrowen, and where they live or travel._
-
-- **What It Is:** The Everlasting Weave clan residing near Stoneheart Inn along Serpentine Trail.
-- **Who:** Tranquil elves skilled at harvesting aspirations via slumber-inducing crafts.
-- **Where:** Midway between Moonfall’s rise toward Crimson Ridge on Verrowen Earth
-- **How It Works:** Under certain moon phases appearing once per decade, visitors inspired by fresh desires undergo subtle transformations upon waking due to mysterious origins linked deep within time-space fabric of ever-unfolding realms beyond mortal understanding
-
 ### Whispersong Crystal Vines (Pitch)
 
 <!-- review-key: rest:idea-mwf1a7zh -->
