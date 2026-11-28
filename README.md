@@ -48,6 +48,7 @@ Every character in the Tavernworks examples comes from this universe.
 | The Wandering Clerk | The Wandering Clerk bot (GuildBreak: Hunt & Hoard). |
 | Burn | UndercoverBurn, the Twitch roast bot: its **Burn (Grand Orrery)** personality is built from his row in `roster.md`. |
 | The Town Crier | Town Crier, the Twitch ad-break bot: its personality is built from his row in `roster.md`. |
+| Rosin | Rosin, Sheamus's AI co-host at [tavernworks.dev/rosin](https://tavernworks.dev/rosin/) and in the Rosin apps: its look and personality are built from its row in `roster.md` and its profile in `universe.md`. |
 | Everyone in `lore.md` | People the player can meet in [Wake in Verrowen](https://tavernworks.dev/verrowen/). GuildScribe's AI replies (the Scribe, the peddlers' `!haggle`, `!npc` characters) also read `lore.md` live. |
 
 When a character changes here, everything picks it up on its own (see below), the example chats on the Tavernworks home page, Sound Bytes and The Wandering Clerk included: they're cast from the Orrery's people, peddlers and wares each time they open.
@@ -65,6 +66,7 @@ Everything below reads [the database](#the-database) built from this repo's `mai
 | The Wandering Clerk (GuildScribe's Hunt & Hoard) | The same as GuildScribe: it's part of the Twitch bot. The separate Wandering Clerk bot reads its road peddlers from the database too | Same; the separate bot at the start of each run and every 30 minutes |
 | UndercoverBurn | The database: Burn's person record (name, race, role, line) | At start-up, then every 30 minutes |
 | Town Crier | The database: the Town Crier's person record (name, race, role, line) | At start-up, then every 30 minutes |
+| Rosin (tavernworks.dev/rosin and the Rosin apps) | The database: Rosin's person record (`rosin`) and its profile note in `universe.md` (look, manner, the smoke) | On open, then every 30 minutes |
 | The Wake in Verrowen narrator's server (the laptop) | The database: the world's name, its places, its maps and lore.md's labels, for every prompt that writes or files lore (auto mode, Add to the Orrery, the catch-ups) | Every 10 minutes |
 | Tavernworks pages (home, Sound Bytes, The Wandering Clerk, the Codex, the review page) | The database: the example chats' people, peddler and ware, the Codex's lore notes, the review page's maps and document names | On open |
 
