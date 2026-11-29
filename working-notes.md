@@ -2406,3 +2406,16 @@ _Made up by the AI in auto mode, 2026-11-12 · about a creature of the wilds of 
 - They gather power from fallen branches carrying whispers while weaving dreams among sleeping souls under moonlight.
 - The limit lies amongst elder eyes witnessing this magic at night-keeping village elders awoken by dreamy awakening feeling sudden urge towards ancient songs lost generations ago
 - Shimmering wings reveal hidden pathways leading nowhere through mystical maze-like forest connecting unknown worlds beyond imagination bringing forth new species emerging out like mist formed using enchanted river water or molten ironworking fireside sparks creating tiny lifeforms never seen before capturing essence spirit beauty interlinked eternal timelessness yet fleeting moments leaving behind only memories shared between distant travelers passing whisperer winds along Serpentine Trail stretching Moonfall rise toward Crimson Ridge forever changed hearts whispered secrets embedded deep into soul woven threads intertwining fates transcending realms across epochs carried tales etched upon heartstrings resonating long after initial encounter fading in collective memory shaping destinies subtly stirring lives transforming them anew amidst the ever-shifting tapestry spun. Shimmering ethereal beings dancing twilight glow emanating delicate song harmonizing unison with rustling leaves conjure enchanting symphony filling every corner echo reverberate throughout ages inspiring profound fascination and wonderment drawing villagers closer together sharing stories passed down hushed tones each one unique melody blending3147: Whisperwind's Silverstream Meadow, Ashen Reach
+
+### The Whispering Hearth-Weave of Stoutwell (Pitch)
+
+<!-- review-key: rest:idea-mx200luw -->
+<!-- added by the AI -->
+_Made up by the AI in auto mode, 2026-11-29 · about something one of Verrowen's guilds or great houses keeps, does or is known for._
+
+- **What it is:** A unique tapestry woven from Ashen Spritelings' silk and fire-charged river stones that hangs in the central well of the Wellhouse tavern.
+- **Who:** Created collaboratively by Murrow, Doric's apprentice Tobin, and the jester Burn to honor the village's history after the original well dried up 550 years ago.
+- **Where:** Suspended within the Great Hall of Stoutwell, connecting the dry central well with the warm hearth where villagers gather.
+- **How it works:** The tapestry subtly glows when a villager approaches with latent magic or deep gratitude; as they share stories or work together near the fire, the weave absorbs their mana to slowly rehydrate the ancient well's roots without requiring external water sources.
+- **Limits:** It only reacts to those who are currently feeling strong emotions or performing acts of kindness, and its glow fades if a person feels too cold from mana deprivation.
+- **Ties:** This project strengthens the bond between Stoutwell and Murrow's irrigation efforts while celebrating Burn's fire magic and Doric's smithing legacy within the town's most sacred space.
